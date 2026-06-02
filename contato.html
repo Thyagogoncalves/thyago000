@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Store Style </title>
+
+    <link rel="stylesheet" href="reset.css">
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css?family=Montserrat&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background: #f4f4f4;
+            color: #222;
+        }
+
+        header {
+            background: #111;
+            padding: 20px 0;
+        }
+
+        .caixa {
+            width: 940px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        nav ul {
+            display: flex;
+            gap: 20px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        nav a:hover {
+            color: #c78c19;
+        }
+
+        main {
+            width: 940px;
+            margin: 40px auto;
+        }
+
+        form {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.1);
+            margin-bottom: 40px;
+        }
+
+        form label,
+        form legend {
+            display: block;
+            font-size: 18px;
+            margin: 15px 0 8px;
+        }
+
+        .input-padrao {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            margin-bottom: 10px;
+            font-size: 16px;
+        }
+
+        textarea.input-padrao {
+            resize: vertical;
+        }
+
+        fieldset {
+            border: 1px solid #ddd;
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 20px;
+        }
+
+        select {
+            padding: 10px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+            font-size: 16px;
+        }
+
+        .checkbox {
+            margin-right: 8px;
+        }
+
+        .enviar {
+            width: 100%;
+            padding: 15px;
+            margin-top: 20px;
+            background: #c78c19;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .enviar:hover {
+            background: #a06d0f;
+        }
+
+        table {
+            width: 100%;
+            background: white;
+            border-collapse: collapse;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 0 15px rgba(51, 73, 114, 0.1);
+        }
+
+        thead {
+            background: #111111;
+            color: white;
+        }
+
+        th, td {
+            padding: 15px;
+            text-align: center;
+            border-bottom: 1px solid #ddd;
+        }
+
+        tbody tr:hover {
+            background: #f5f5f5;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="caixa">
+            <h1>
+                <img src="baneng" alt="Logo Store Style">
+            </h1>
+
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="produtos.html">Produtos</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <form>
+
+            <label for="nomesobrenome">Nome e Sobrenome</label>
+            <input 
+                type="text" 
+                id="nomesobrenome" 
+                class="input-padrao" 
+                required
+            >
+
+            <label for="email">E-mail</label>
+            <input 
+                type="email" 
+                id="email" 
+                class="input-padrao" 
+                required 
+                placeholder="seuemail@dominio.com"
+            >
+
+            <label for="telefone">Telefone</label>
+            <input 
+                type="tel" 
+                id="telefone" 
+                class="input-padrao" 
+                required 
+                placeholder="(xx) xxxxx-xxxx"
+            >
+
+            <label for="mensagem">Mensagem</label>
+            <textarea 
+                cols="70" 
+                rows="10" 
+                id="mensagem" 
+                class="input-padrao" 
+                required
+            ></textarea>
+
+            <fieldset>
+                <legend>Como prefere o nosso contato?</legend>
+
+                <label for="radio-email">
+                    <input 
+                        type="radio" 
+                        name="contato" 
+                        value="email" 
+                        id="radio-email"
+                    >
+                    E-mail
+                </label>
+
+                <label for="radio-telefone">
+                    <input 
+                        type="radio" 
+                        name="contato" 
+                        value="telefone" 
+                        id="radio-telefone"
+                    >
+                    Telefone
+                </label>
+
+                <label for="radio-whatsapp">
+                    <input 
+                        type="radio" 
+                        name="contato" 
+                        value="whatsapp" 
+                        id="radio-whatsapp"
+                    >
+                    WhatsApp
+                </label>
+            </fieldset>
+
+            <fieldset>
+                <legend>Qual horário prefere ser atendido?</legend>
+
+                <select>
+                    <option>Manhã</option>
+                    <option>Tarde</option>
+                    <option>Noite</option>
+                </select>
+            </fieldset>
+
+            <label>
+                <input 
+                    type="checkbox" 
+                    class="checkbox" 
+                    checked
+                >
+                Gostaria de receber nossas novidades por e-mail?
+            </label>
+
+            <input 
+                type="submit" 
+                value="Enviar Formulário" 
+                class="enviar"
+            >
+
+        </form>
+
+        <table>
+
+            <thead>
+                <tr>
+                    <th>Dia</th>
+                    <th>Horário</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>Segunda</td>
+                    <td>10h - 19h</td>
+                </tr>
+
+                <tr>
+                    <td>Terça</td>
+                    <td>10h - 19h</td>
+                </tr>
+
+                <tr>
+                    <td>Quarta</td>
+                    <td>10h - 19h</td>
+                </tr>
+
+                <tr>
+                    <td>Quinta</td>
+                    <td>10h - 19h</td>
+                </tr>
+
+                <tr>
+                    <td>Sexta</td>
+                    <td>h - 18h</td>
+                </tr>
+            </tbody>
+
+        </table>
+
+    </main>
+
+</body>
+</html>
